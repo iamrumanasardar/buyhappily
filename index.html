@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Buyhappily - thoughtfully made everyday essentials." />
+    <title>Buyhappily</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2320231f'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23f1c85b'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">Free shipping on orders over $75</div>
+    <header class="header">
+      <a class="brand" href="#" aria-label="Buyhappily home">buyhappily</a>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-link active" data-category="All">Shop</button>
+        <button class="nav-link" data-category="New">New arrivals</button>
+        <button class="nav-link" data-category="Home">Best sellers</button>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="searchButton" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        </button>
+        <button class="cart-button" id="cartButton" aria-label="Open cart">
+          Cart <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">The everyday collection</p>
+          <h1>Good things for<br /><em>good days.</em></h1>
+          <p class="hero-text">Thoughtful essentials, joyful details, and quality made to stay.</p>
+          <button class="primary-button" id="shopButton">Shop the collection <span>→</span></button>
+        </div>
+        <div class="hero-art" aria-label="A cheerful collection of everyday products">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-card card-vase">
+            <div class="vase"><span class="stem stem-a"></span><span class="stem stem-b"></span><i></i></div>
+          </div>
+          <div class="hero-card card-mug"><div class="mug"><span></span></div></div>
+          <div class="hero-card card-bag"><div class="bag"><span>happy<br />everyday</span></div></div>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="shop-heading">
+          <div>
+            <p class="eyebrow">Find your favorite</p>
+            <h2>Made for everyday</h2>
+          </div>
+          <div class="filters" id="filters" aria-label="Product filters">
+            <button class="filter active" data-category="All">All</button>
+            <button class="filter" data-category="Home">Home</button>
+            <button class="filter" data-category="Accessories">Accessories</button>
+            <button class="filter" data-category="Lifestyle">Lifestyle</button>
+          </div>
+        </div>
+        <div class="search-row" id="searchRow" hidden>
+          <label for="searchInput">Search products</label>
+          <input id="searchInput" type="search" placeholder="Try “mug” or “bag”" />
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="newsletter">
+        <p class="eyebrow">Good mail only</p>
+        <h2>Join the happy list</h2>
+        <p>Fresh finds, occasional offers, and plenty of delight.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="emailInput" placeholder="Email address" required />
+          <button type="submit">Subscribe <span>→</span></button>
+        </form>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#">buyhappily</a>
+      <p>© 2026 Buyhappily</p>
+      <div>
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Your cart</h2>
+        <button class="close-button" id="closeCart" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer" id="cartFooter">
+        <div><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+        <button class="checkout-button">Checkout</button>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
